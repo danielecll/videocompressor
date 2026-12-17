@@ -1,0 +1,99 @@
+# ==========================================
+# Sistema Operativo (Windows / macOS / Linux)
+# ==========================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+.DS_Store
+.AppleDouble
+.LSOverride
+*~
+
+# ==========================================
+# IDE ed Editor
+# ==========================================
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.swp
+
+# ==========================================
+# Segreti, Variabili d'ambiente e Log
+# ==========================================
+.env
+.env.*
+!.env.example
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# ==========================================
+# C# / .NET
+# ==========================================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Node.js / Frontend (React / Vite / TS)
+# ==========================================
+node_modules/
+dist/
+dist-ssr/
+.next/
+.nuxt/
+.vite/
+.turbo/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
